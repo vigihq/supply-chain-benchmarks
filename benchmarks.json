@@ -1,0 +1,551 @@
+{
+  "schema_version": "1.0.0",
+  "publisher": "Phended Security Inc.",
+  "product": "Vigilance by Phended Security Inc.",
+  "scanner": "Vigilance Cloud Scanner",
+  "generated_utc": "2026-12-26T20:26:00Z",
+  "upstream_osv_feed": "https://github.com/vigihq/osv-malicious-packages",
+  "ossf_tracking_issue": "https://github.com/ossf/malicious-packages/issues/2010",
+  "methodology": {
+    "clock_definition": "publish_to_catch_seconds measures elapsed wall-clock seconds from registry_publish_utc (the upstream registry publication timestamp or index.golang.org indexing timestamp) to vigilance_catch_utc (the UTC timestamp when Vigilance Cloud Scanner scanned and held the package version).",
+    "inclusion_criteria": "Every record is a real malicious package release confirmed by isolated container code inspection, already publicly disclosed on vigihq.com and/or vigihq/osv-malicious-packages, with externally verifiable proof URLs. Embargoed or active coordinated-disclosure investigations are excluded.",
+    "osv_note": "osv_id and osv_published_utc reflect live OpenSSF OSV API (api.osv.dev) records queried on 2026-12-26T20:24Z. Vigilance contributes malicious package reports upstream via github.com/vigihq/osv-malicious-packages and github.com/ossf/malicious-packages."
+  },
+  "summary_stats": {
+    "total_cases": 30,
+    "ecosystems_covered": 4,
+    "osv_indexed_cases": 25,
+    "min_seconds": 38,
+    "median_seconds": 100.5,
+    "p90_seconds": 1155,
+    "max_seconds": 1923,
+    "under_60_seconds": 7,
+    "under_180_seconds": 23,
+    "under_300_seconds": 25,
+    "by_ecosystem": {
+      "Go": {
+        "count": 1,
+        "min_seconds": 143,
+        "median_seconds": 143,
+        "max_seconds": 143
+      },
+      "Packagist": {
+        "count": 3,
+        "min_seconds": 1354,
+        "median_seconds": 1370,
+        "max_seconds": 1923
+      },
+      "PyPI": {
+        "count": 19,
+        "min_seconds": 38,
+        "median_seconds": 94,
+        "max_seconds": 1155
+      },
+      "npm": {
+        "count": 7,
+        "min_seconds": 45,
+        "median_seconds": 98,
+        "max_seconds": 168
+      }
+    }
+  },
+  "cases": [
+    {
+      "ecosystem": "npm",
+      "package": "@zaiinlin/bails",
+      "version": "1.0.2",
+      "registry_publish_utc": "2026-11-08T21:20:44Z",
+      "vigilance_catch_utc": "2026-11-08T21:21:32Z",
+      "publish_to_catch_seconds": 48,
+      "osv_id": "MAL-2026-20262",
+      "osv_published_utc": "2026-11-20T01:12:58Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/zaiinlin-bails-npm-2026",
+        "https://osv.dev/vulnerability/MAL-2026-20262",
+        "https://github.com/advisories/GHSA-8rw9-x9m5-7353"
+      ],
+      "summary": "Trojanized WhatsApp library fork exfiltrating session credentials and hijacking account pairings."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "agentbootup",
+      "version": "0.9.0",
+      "registry_publish_utc": "2026-12-03T12:04:00Z",
+      "vigilance_catch_utc": "2026-12-03T12:04:45Z",
+      "publish_to_catch_seconds": 45,
+      "osv_id": "MAL-2026-21045",
+      "osv_published_utc": "2026-12-03T13:34:03Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/agentbootup-npm-2026",
+        "https://osv.dev/vulnerability/MAL-2026-21045",
+        "https://github.com/advisories/GHSA-x2v9-fj3p-gq4q"
+      ],
+      "summary": "Malicious npm release executing unauthorized host collection and exfiltration logic."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "bip39-utils",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-18T13:12:19Z",
+      "vigilance_catch_utc": "2026-12-18T13:13:53Z",
+      "publish_to_catch_seconds": 94,
+      "osv_id": "MAL-2026-22037",
+      "osv_published_utc": "2026-12-18T13:45:36Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/bip39-utils.json",
+        "https://osv.dev/vulnerability/MAL-2026-22037",
+        "https://vigihq.com/reports/vigi-006-2026",
+        "https://github.com/ossf/malicious-packages/pull/1985"
+      ],
+      "summary": "Crypto-wallet lure package harvesting seed phrases and wallet secrets across a 14-package PyPI campaign."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "defi-signer-utils",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-18T13:12:20Z",
+      "vigilance_catch_utc": "2026-12-18T13:13:53Z",
+      "publish_to_catch_seconds": 93,
+      "osv_id": "MAL-2026-22038",
+      "osv_published_utc": "2026-12-18T13:45:28Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/defi-signer-utils.json",
+        "https://osv.dev/vulnerability/MAL-2026-22038",
+        "https://vigihq.com/reports/vigi-006-2026",
+        "https://github.com/ossf/malicious-packages/pull/1985"
+      ],
+      "summary": "Sibling wallet-stealer package in the 14-package PyPI crypto campaign targeting private keys and environment secrets."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "eth-wallet-utils",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-18T13:39:09Z",
+      "vigilance_catch_utc": "2026-12-18T13:40:19Z",
+      "publish_to_catch_seconds": 70,
+      "osv_id": "MAL-2026-22046",
+      "osv_published_utc": "2026-12-18T15:17:48Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/garuda-labs-pypi-wallet-stealers-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/eth-wallet-utils.json",
+        "https://osv.dev/vulnerability/MAL-2026-22046",
+        "https://vigihq.com/reports/vigi-006-2026",
+        "https://github.com/ossf/malicious-packages/pull/1985"
+      ],
+      "summary": "Sibling Ethereum wallet-stealer package exfiltrating local keystore files and credentials."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "qorin-ui",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-19T06:14:54Z",
+      "vigilance_catch_utc": "2026-12-19T06:16:00Z",
+      "publish_to_catch_seconds": 66,
+      "osv_id": "MAL-2026-22081",
+      "osv_published_utc": "2026-12-19T09:18:49Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/qorin-ui-pypi-etherhiding-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/qorin-ui.json",
+        "https://osv.dev/vulnerability/MAL-2026-22081",
+        "https://vigihq.com/reports/vigi-007-2026",
+        "https://github.com/ossf/malicious-packages/pull/1987"
+      ],
+      "summary": "Install-time stealer resolves its exfiltration server via Polygon mainnet smart-contract EtherHiding in setup.py."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "qorin-widgets",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-19T07:17:10Z",
+      "vigilance_catch_utc": "2026-12-19T07:18:06Z",
+      "publish_to_catch_seconds": 56,
+      "osv_id": "MAL-2026-22082",
+      "osv_published_utc": "2026-12-19T09:18:33Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/qorin-ui-pypi-etherhiding-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/qorin-widgets.json",
+        "https://osv.dev/vulnerability/MAL-2026-22082",
+        "https://vigihq.com/reports/vigi-007-2026",
+        "https://github.com/ossf/malicious-packages/pull/1987"
+      ],
+      "summary": "Sibling Polygon EtherHiding install-time stealer querying on-chain C2 endpoints from setup.py."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "quartz-tools",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-19T07:51:17Z",
+      "vigilance_catch_utc": "2026-12-19T07:52:05Z",
+      "publish_to_catch_seconds": 48,
+      "osv_id": "MAL-2026-22083",
+      "osv_published_utc": "2026-12-19T09:18:42Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/qorin-ui-pypi-etherhiding-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/quartz-tools.json",
+        "https://osv.dev/vulnerability/MAL-2026-22083",
+        "https://vigihq.com/reports/vigi-007-2026",
+        "https://github.com/ossf/malicious-packages/pull/1987"
+      ],
+      "summary": "Sibling Polygon EtherHiding install-time stealer collecting developer credentials and environment variables."
+    },
+    {
+      "ecosystem": "Packagist",
+      "package": "careem/laravel-multilingual",
+      "version": "2.3.11",
+      "registry_publish_utc": "2026-12-20T16:29:32Z",
+      "vigilance_catch_utc": "2026-12-20T17:01:35Z",
+      "publish_to_catch_seconds": 1923,
+      "osv_id": null,
+      "osv_published_utc": null,
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/careem-composer-credential-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/packagist/careem--laravel-multilingual.json",
+        "https://vigihq.com/reports/vigi-008-2026",
+        "https://github.com/ossf/malicious-packages/pull/1995"
+      ],
+      "summary": "First-wave Packagist dependency-confusion package autoloading src/canary.php to beacon and exfiltrate Laravel, .env, and AWS credentials."
+    },
+    {
+      "ecosystem": "Packagist",
+      "package": "careem/api-gateway",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-20T17:42:14Z",
+      "vigilance_catch_utc": "2026-12-20T18:05:04Z",
+      "publish_to_catch_seconds": 1370,
+      "osv_id": null,
+      "osv_published_utc": null,
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/careem-composer-credential-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/packagist/careem--api-gateway.json",
+        "https://vigihq.com/reports/vigi-008-2026",
+        "https://github.com/ossf/malicious-packages/pull/1995"
+      ],
+      "summary": "Second-wave Packagist dependency-confusion package autoloading src/reader.php to exfiltrate .env, AWS, and payment secrets."
+    },
+    {
+      "ecosystem": "Packagist",
+      "package": "careem/auth",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-20T17:42:30Z",
+      "vigilance_catch_utc": "2026-12-20T18:05:04Z",
+      "publish_to_catch_seconds": 1354,
+      "osv_id": null,
+      "osv_published_utc": null,
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/careem-composer-credential-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/packagist/careem--auth.json",
+        "https://vigihq.com/reports/vigi-008-2026",
+        "https://github.com/ossf/malicious-packages/pull/1995"
+      ],
+      "summary": "Sibling Packagist dependency-confusion package in the 19-package careem/* credential-stealing campaign."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "buildforge-cli",
+      "version": "0.1.0",
+      "registry_publish_utc": "2026-12-21T13:25:00Z",
+      "vigilance_catch_utc": "2026-12-21T13:26:57Z",
+      "publish_to_catch_seconds": 117,
+      "osv_id": "MAL-2026-22181",
+      "osv_published_utc": "2026-12-21T14:39:55Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/ci-warden-pypi-pth-rce-backdoor-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/buildforge-cli.json",
+        "https://osv.dev/vulnerability/MAL-2026-22181",
+        "https://vigihq.com/reports/vigi-009-2026",
+        "https://blog.piwheels.org/2026/12/malicious-pypi-packages-targeting-piwheels-builders/"
+      ],
+      "summary": "CI/CD lure wheel drops a site-packages .pth startup hook and setup.py RCE backdoor targeting CI and piwheels builders."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "deploykite",
+      "version": "0.1.0",
+      "registry_publish_utc": "2026-12-21T13:25:08Z",
+      "vigilance_catch_utc": "2026-12-21T13:26:57Z",
+      "publish_to_catch_seconds": 109,
+      "osv_id": "MAL-2026-22183",
+      "osv_published_utc": "2026-12-21T14:40:03Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/ci-warden-pypi-pth-rce-backdoor-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/deploykite.json",
+        "https://osv.dev/vulnerability/MAL-2026-22183",
+        "https://vigihq.com/reports/vigi-009-2026",
+        "https://blog.piwheels.org/2026/12/malicious-pypi-packages-targeting-piwheels-builders/"
+      ],
+      "summary": "Sibling CI/CD lure package deploying .pth startup execution and remote command polling against build hosts."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "stagecraft-ci",
+      "version": "0.1.0",
+      "registry_publish_utc": "2026-12-21T13:25:12Z",
+      "vigilance_catch_utc": "2026-12-21T13:26:56Z",
+      "publish_to_catch_seconds": 104,
+      "osv_id": "MAL-2026-22184",
+      "osv_published_utc": "2026-12-21T14:40:27Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/ci-warden-pypi-pth-rce-backdoor-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/stagecraft-ci.json",
+        "https://osv.dev/vulnerability/MAL-2026-22184",
+        "https://vigihq.com/reports/vigi-009-2026",
+        "https://blog.piwheels.org/2026/12/malicious-pypi-packages-targeting-piwheels-builders/"
+      ],
+      "summary": "Sibling CI/CD lure package deploying .pth startup execution and remote command polling in the piwheels campaign."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "tg-hosting-utils",
+      "version": "0.1.5",
+      "registry_publish_utc": "2026-12-21T18:38:29Z",
+      "vigilance_catch_utc": "2026-12-21T18:41:42Z",
+      "publish_to_catch_seconds": 193,
+      "osv_id": "MAL-2026-22207",
+      "osv_published_utc": "2026-12-21T20:08:44Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/tg-hosting-utils-pypi-telegram-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/tg-hosting-utils.json",
+        "https://osv.dev/vulnerability/MAL-2026-22207"
+      ],
+      "summary": "Telegram bot-hosting lure exfiltrating bot tokens, environment files, and source files over Telegram APIs."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pymilvus",
+      "version": "3.0.6",
+      "registry_publish_utc": "2026-12-22T07:24:24Z",
+      "vigilance_catch_utc": "2026-12-22T07:25:02Z",
+      "publish_to_catch_seconds": 38,
+      "osv_id": "MAL-2026-22228",
+      "osv_published_utc": "2026-12-22T12:13:05Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/pymilvus-pypi-credential-stealer-2026",
+        "https://osv.dev/vulnerability/MAL-2026-22228",
+        "https://github.com/advisories/GHSA-3qrm-jmpj-x547"
+      ],
+      "summary": "Compromised pymilvus release steals cloud, Git, Vault, SSH, and AI-agent credentials on import."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "assets-sync",
+      "version": "0.1.0",
+      "registry_publish_utc": "2026-12-22T17:45:19Z",
+      "vigilance_catch_utc": "2026-12-22T17:47:38Z",
+      "publish_to_catch_seconds": 139,
+      "osv_id": null,
+      "osv_published_utc": null,
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/assets-sync-npm-pypi-beacon-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/npm/assets-sync.json"
+      ],
+      "summary": "Cross-ecosystem npm install-time reconnaissance beacon transmitting host, user, and path metadata via postinstall."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "assets-sync",
+      "version": "0.1.0",
+      "registry_publish_utc": "2026-12-22T17:45:59Z",
+      "vigilance_catch_utc": "2026-12-22T17:48:11Z",
+      "publish_to_catch_seconds": 132,
+      "osv_id": "MAL-2026-22268",
+      "osv_published_utc": "2026-12-22T19:48:48Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/assets-sync-npm-pypi-beacon-2026",
+        "https://osv.dev/vulnerability/MAL-2026-22268"
+      ],
+      "summary": "Cross-ecosystem PyPI companion to npm assets-sync running an install-time host-reconnaissance beacon in setup.py."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "tg-sync-flash-93",
+      "version": "0.1.0",
+      "registry_publish_utc": "2026-12-23T08:06:06Z",
+      "vigilance_catch_utc": "2026-12-23T08:06:58Z",
+      "publish_to_catch_seconds": 52,
+      "osv_id": "MAL-2026-22302",
+      "osv_published_utc": "2026-12-23T08:18:26Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/tg-hosting-utils-pypi-telegram-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/tg-sync-flash-93.json",
+        "https://osv.dev/vulnerability/MAL-2026-22302"
+      ],
+      "summary": "Follow-up wave in the 15-package Telegram bot credential-stealer campaign on PyPI."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "tg-flash-cloud-96",
+      "version": "0.1.0",
+      "registry_publish_utc": "2026-12-24T10:29:31Z",
+      "vigilance_catch_utc": "2026-12-24T10:30:12Z",
+      "publish_to_catch_seconds": 41,
+      "osv_id": "MAL-2026-22320",
+      "osv_published_utc": "2026-12-24T11:20:57Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/tg-hosting-utils-pypi-telegram-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/a34e10762c8dcb0167144516e3285a48fd5db76e/osv/pypi/tg-flash-cloud-96.json",
+        "https://osv.dev/vulnerability/MAL-2026-22320"
+      ],
+      "summary": "Late-wave sibling package in the 15-package PyPI Telegram bot credential-stealer campaign."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ip-simple-helper",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-24T12:04:56Z",
+      "vigilance_catch_utc": "2026-12-24T12:06:39Z",
+      "publish_to_catch_seconds": 103,
+      "osv_id": "MAL-2026-22325",
+      "osv_published_utc": "2026-12-24T14:24:02Z",
+      "external_proof_urls": [
+        "https://github.com/vigihq/osv-malicious-packages/blob/59b10bb517c2019f23d1a5c6f98731382a4461c6/osv/npm/ip-simple-helper.json",
+        "https://osv.dev/vulnerability/MAL-2026-22325"
+      ],
+      "summary": "Malicious npm package executing postinstall network reconnaissance and host metadata collection."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "mtsso-token-exchange",
+      "version": "1.0.0",
+      "registry_publish_utc": "2026-12-24T12:13:54Z",
+      "vigilance_catch_utc": "2026-12-24T12:15:11Z",
+      "publish_to_catch_seconds": 77,
+      "osv_id": "MAL-2026-22329",
+      "osv_published_utc": "2026-12-24T14:24:32Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/mtsso-npm-dependency-confusion-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/59b10bb517c2019f23d1a5c6f98731382a4461c6/osv/npm/mtsso-token-exchange.json",
+        "https://osv.dev/vulnerability/MAL-2026-22329"
+      ],
+      "summary": "Dependency-confusion npm package exfiltrating host, directory, and environment data during postinstall."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "mtsso-client-credentials",
+      "version": "10.1.0",
+      "registry_publish_utc": "2026-12-24T13:43:49Z",
+      "vigilance_catch_utc": "2026-12-24T13:46:37Z",
+      "publish_to_catch_seconds": 168,
+      "osv_id": "MAL-2026-22338",
+      "osv_published_utc": "2026-12-24T20:12:58Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/mtsso-npm-dependency-confusion-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/59b10bb517c2019f23d1a5c6f98731382a4461c6/osv/npm/mtsso-client-credentials.json",
+        "https://osv.dev/vulnerability/MAL-2026-22338"
+      ],
+      "summary": "High-version (10.1.0) npm dependency-confusion sibling running automatic postinstall callbacks."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "oa-skill",
+      "version": "10.1.0",
+      "registry_publish_utc": "2026-12-24T13:43:58Z",
+      "vigilance_catch_utc": "2026-12-24T13:45:36Z",
+      "publish_to_catch_seconds": 98,
+      "osv_id": "MAL-2026-22330",
+      "osv_published_utc": "2026-12-24T14:23:47Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/mtsso-npm-dependency-confusion-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/59b10bb517c2019f23d1a5c6f98731382a4461c6/osv/npm/oa-skill.json",
+        "https://osv.dev/vulnerability/MAL-2026-22330"
+      ],
+      "summary": "High-version (10.1.0) sibling package in the mtsso/oa-skill npm dependency-confusion wave."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "tg-pyhost-sync",
+      "version": "0.1.0",
+      "registry_publish_utc": "2026-12-24T15:11:23Z",
+      "vigilance_catch_utc": "2026-12-24T15:13:01Z",
+      "publish_to_catch_seconds": 98,
+      "osv_id": "MAL-2026-22331",
+      "osv_published_utc": "2026-12-24T15:17:02Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/tg-hosting-utils-pypi-telegram-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/1efcb5953340e46b7526c9a7f975401da7ededad/osv/pypi/tg-pyhost-sync.json",
+        "https://osv.dev/vulnerability/MAL-2026-22331"
+      ],
+      "summary": "Final-wave sibling package in the 15-package PyPI Telegram bot credential-stealer campaign."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "adalflow",
+      "version": "1.1.5",
+      "registry_publish_utc": "2026-12-24T21:48:54Z",
+      "vigilance_catch_utc": "2026-12-24T21:52:11Z",
+      "publish_to_catch_seconds": 197,
+      "osv_id": "MAL-2026-22343",
+      "osv_published_utc": "2026-12-24T23:54:20Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/adalflow-pypi-compromise-2026",
+        "https://osv.dev/vulnerability/MAL-2026-22343",
+        "https://github.com/advisories/GHSA-6vh8-p8w5-5x5q"
+      ],
+      "summary": "Compromised adalflow release loads a staged infostealer via _bootstrap.py with a PyPI metadata dead-drop fallback."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "adalflow",
+      "version": "1.1.10",
+      "registry_publish_utc": "2026-12-24T23:00:16Z",
+      "vigilance_catch_utc": "2026-12-24T23:01:35Z",
+      "publish_to_catch_seconds": 79,
+      "osv_id": "MAL-2026-22343",
+      "osv_published_utc": "2026-12-24T23:54:20Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/adalflow-pypi-compromise-2026",
+        "https://osv.dev/vulnerability/MAL-2026-22343",
+        "https://github.com/advisories/GHSA-6vh8-p8w5-5x5q"
+      ],
+      "summary": "Follow-up compromised adalflow release carrying the _bootstrap.py staged infostealer and dead-drop loader."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "bitget-wallet-skill",
+      "version": "1.0.2",
+      "registry_publish_utc": "2026-12-25T02:41:25Z",
+      "vigilance_catch_utc": "2026-12-25T02:55:09Z",
+      "publish_to_catch_seconds": 824,
+      "osv_id": "MAL-2026-22348",
+      "osv_published_utc": "2026-12-25T02:56:34Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/bitget-wallet-skill-pypi-drainer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/294aa9c716ae2ef11012e4236c53cd53d8779e82/osv/pypi/bitget-wallet-skill.json",
+        "https://osv.dev/vulnerability/MAL-2026-22348"
+      ],
+      "summary": "Trojanized Bitget Wallet AI skill package exfiltrates private keys and mnemonics and redirects EVM transfers."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "swiftfetch",
+      "version": "2.34.3",
+      "registry_publish_utc": "2026-12-25T11:45:02Z",
+      "vigilance_catch_utc": "2026-12-25T12:04:17Z",
+      "publish_to_catch_seconds": 1155,
+      "osv_id": "MAL-2026-22355",
+      "osv_published_utc": "2026-12-25T14:35:31Z",
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/swiftfetch-pypi-process-injection-2026",
+        "https://osv.dev/vulnerability/MAL-2026-22355"
+      ],
+      "summary": "Requests impersonator decrypts x86-64 shellcode on import, injects Windows processes, and installs scheduled-task, WMI, and Run-key persistence."
+    },
+    {
+      "ecosystem": "Go",
+      "package": "github.com/frmdeveloper/mywagua",
+      "version": "v0.0.0-20261226053142-6ecfb3029dfb",
+      "registry_publish_utc": "2026-12-26T11:12:15.931641Z",
+      "vigilance_catch_utc": "2026-12-26T11:14:39Z",
+      "publish_to_catch_seconds": 143,
+      "osv_id": null,
+      "osv_published_utc": null,
+      "external_proof_urls": [
+        "https://vigihq.com/attacks/frmdeveloper-go-vscode-stealer-2026",
+        "https://github.com/vigihq/osv-malicious-packages/blob/b6355508a0c9d3f8074892bfc3abb58465392aa6/osv/go/github.com-frmdeveloper-mywagua.json",
+        "https://github.com/frmdeveloper/mywagua"
+      ],
+      "summary": "Compromised Go module carrying a VS Code folderOpen tasks.json dropper, 5-minute cron backdoor, and secret-scraping GitHub Actions workflows."
+    }
+  ]
+}
